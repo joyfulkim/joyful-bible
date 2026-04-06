@@ -1,14 +1,14 @@
 export type Book = {
   id: number
   name: string
-  abbreviation: string
+  abbr: string
   testament: 'old' | 'new'
   chapter_count: number
 }
 
 export type Verse = {
   id: number
-  book_id: number
+  book_id?: number
   chapter: number
   verse: number
   text: string

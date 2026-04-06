@@ -30,7 +30,7 @@ export default function SearchClient() {
         .textSearch("text", query.trim(), { type: "plain" })
         .limit(50);
 
-      setResults((data as Result[]) ?? []);
+      setResults((data as unknown as Result[]) ?? []);
       setSearched(true);
     });
   }

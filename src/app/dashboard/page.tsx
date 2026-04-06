@@ -5,8 +5,10 @@ export default async function DashboardPage() {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
 
-  let progress: { book_id: number; chapter: number; last_read_at: string }[] = [];
-  let bookmarks: { id: string; note: string | null; created_at: string; verses: { chapter: number; verse: number; text: string; books: { name: string } | null } | null }[] = [];
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  let progress: any[] = [];
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  let bookmarks: any[] = [];
 
   if (user) {
     const [{ data: p }, { data: b }] = await Promise.all([
@@ -36,7 +38,7 @@ export default async function DashboardPage() {
     <DashboardClient
       user={user}
       progress={progress}
-      bookmarks={bookmarks as []}
+      bookmarks={bookmarks}
       totalChapters={totalChapters}
       readChapters={readChapters}
       books={books ?? []}
