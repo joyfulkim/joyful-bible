@@ -47,6 +47,30 @@
   --foreground: var(--on-surface);
 }
 
+.dark {
+  --primary: #a9c7ff;
+  --primary-container: #244779;
+  --on-primary: #003063;
+  --on-primary-container: #d5e3ff;
+  --secondary: #e9c176;
+  --secondary-container: #5b4200;
+  --on-secondary: #3e2e00;
+  --on-secondary-container: #fed688;
+  --surface: #141312;
+  --surface-dim: #141312;
+  --surface-bright: #3a3935;
+  --surface-container-lowest: #0f0e0c;
+  --surface-container-low: #1c1c19;
+  --surface-container-high: #2e2d2a;
+  --surface-container-highest: #393835;
+  --on-surface: #e5e2dd;
+  --inverse-surface: #e5e2dd;
+  --outline: #8d9199;
+  --outline-variant: #43474e;
+  --background: var(--surface);
+  --foreground: var(--on-surface);
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);

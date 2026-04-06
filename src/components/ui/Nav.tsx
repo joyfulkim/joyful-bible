@@ -15,6 +15,27 @@ export default function Nav() {
   const pathname = usePathname();
   const router = useRouter();
   const [user, setUser] = useState<User | null>(null);
+  const [dark, setDark] = useState(false);
+
+  useEffect(() => {
+    const saved = localStorage.getItem("theme");
+    if (saved === "dark") {
+      document.documentElement.classList.add("dark");
+      setDark(true);
+    }
+  }, []);
+
+  function toggleDark() {
+    const next = !dark;
+    setDark(next);
+    if (next) {
+      document.documentElement.classList.add("dark");
+      localStorage.setItem("theme", "dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+      localStorage.setItem("theme", "light");
+    }
+  }
 
   useEffect(() => {
     const supabase = createClient();
@@ -38,6 +59,13 @@ export default function Nav() {
           조이플 성경
         </Link>
         <div className="flex items-center gap-1">
+          <button
+            onClick={toggleDark}
+            className="w-8 h-8 rounded-full flex items-center justify-center text-[var(--outline)] hover:bg-[var(--surface-container-high)] transition-colors"
+            aria-label="다크모드 전환"
+          >
+            <span className="material-symbols-outlined text-[20px]">{dark ? "light_mode" : "dark_mode"}</span>
+          </button>
           <nav className="flex gap-1">
             {links.map(({ href, label, icon }) => {
               const active = pathname === href;

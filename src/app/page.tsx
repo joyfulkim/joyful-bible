@@ -9,7 +9,7 @@ export default async function ReaderPage({
   const { book = "1", chapter = "1" } = await searchParams;
   const supabase = await createClient();
 
-  const [{ data: books }, { data: verses }] = await Promise.all([
+  const [{ data: books }, { data: verses }, { data: { user } }] = await Promise.all([
     supabase.from("books").select("id,name,abbr,testament,chapter_count").order("id"),
     supabase
       .from("verses")
@@ -17,6 +17,7 @@ export default async function ReaderPage({
       .eq("book_id", Number(book))
       .eq("chapter", Number(chapter))
       .order("verse"),
+    supabase.auth.getUser(),
   ]);
 
   const currentBook = books?.find((b) => b.id === Number(book));
@@ -27,6 +28,7 @@ export default async function ReaderPage({
       verses={verses ?? []}
       currentBook={currentBook ?? null}
       currentChapter={Number(chapter)}
+      user={user}
     />
   );
 }
