@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
@@ -55,8 +56,9 @@ export default function Nav() {
   return (
     <header className="sticky top-0 z-50 bg-[var(--surface-container-low)] border-b border-[var(--outline-variant)]">
       <div className="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
-        <Link href="/" className="text-lg font-bold text-[var(--primary)]">
-          조이플 성경
+        <Link href="/" className="flex items-center gap-2">
+          <Image src="/logo.png" alt="조이플 성경" width={28} height={28} className="rounded-md" />
+          <span className="text-lg font-bold text-[var(--primary)]">조이플 성경</span>
         </Link>
         <div className="flex items-center gap-1">
           <button
