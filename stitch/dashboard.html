@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&amp;family=Nanum+Gothic:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "tertiary-container": "#bcaa81",
+                  "on-surface": "#1c1c19",
+                  "inverse-primary": "#a9c7ff",
+                  "primary-container": "#002d5e",
+                  "on-secondary-container": "#785a1a",
+                  "tertiary-fixed-dim": "#d8c59b",
+                  "error": "#ba1a1a",
+                  "surface-container-highest": "#e5e2dd",
+                  "on-tertiary-fixed-variant": "#524525",
+                  "surface-tint": "#3e5f92",
+                  "outline-variant": "#c3c6d0",
+                  "surface-container-high": "#ebe8e3",
+                  "outline": "#747780",
+                  "primary": "#001939",
+                  "primary-fixed": "#d6e3ff",
+                  "error-container": "#ffdad6",
+                  "secondary-container": "#fed488",
+                  "on-background": "#1c1c19",
+                  "inverse-surface": "#31302d",
+                  "surface-bright": "#fcf9f4",
+                  "on-primary-container": "#7696cd",
+                  "on-tertiary": "#ffffff",
+                  "secondary-fixed": "#ffdea5",
+                  "on-error-container": "#93000a",
+                  "on-secondary": "#ffffff",
+                  "surface-container-lowest": "#ffffff",
+                  "on-primary": "#ffffff",
+                  "surface-container-low": "#f6f3ee",
+                  "surface": "#fcf9f4",
+                  "on-error": "#ffffff",
+                  "on-tertiary-fixed": "#241a01",
+                  "on-primary-fixed": "#001b3d",
+                  "on-primary-fixed-variant": "#244779",
+                  "surface-dim": "#dcdad5",
+                  "secondary": "#775a19",
+                  "secondary-fixed-dim": "#e9c176",
+                  "background": "#fcf9f4",
+                  "inverse-on-surface": "#f3f0eb",
+                  "primary-fixed-dim": "#a9c7ff",
+                  "tertiary-fixed": "#f5e1b5",
+                  "on-tertiary-container": "#4b3e1f",
+                  "on-secondary-fixed-variant": "#5d4201",
+                  "on-surface-variant": "#43474f",
+                  "on-secondary-fixed": "#261900",
+                  "surface-variant": "#e5e2dd",
+                  "surface-container": "#f0ede9",
+                  "tertiary": "#6b5d3a"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.125rem",
+                  "lg": "0.25rem",
+                  "xl": "0.5rem",
+                  "full": "0.75rem"
+          },
+          "fontFamily": {
+                  "headline": ["Nanum Myeongjo", "serif"],
+                  "body": ["Nanum Gothic", "sans-serif"],
+                  "label": ["Nanum Gothic", "sans-serif"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-note {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(24px);
+    }
+    .text-gradient {
+      background: linear-gradient(135deg, #001939 0%, #002d5e 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar Implementation -->
+<header class="bg-[#fcf9f4] dark:bg-slate-950 flex justify-between items-center w-full px-6 py-4 fixed top-0 z-50">
+<div class="text-2xl font-bold font-headline text-[#001939] dark:text-white">Joyful Bible</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 hover:bg-[#f6f3ee] dark:hover:bg-slate-800 transition-colors duration-200 px-3 py-1 rounded-xl" href="#">읽기</a>
+<a class="text-slate-600 dark:text-slate-400 hover:bg-[#f6f3ee] dark:hover:bg-slate-800 transition-colors duration-200 px-3 py-1 rounded-xl" href="#">오디오</a>
+<a class="text-[#002D5E] dark:text-blue-400 font-bold px-3 py-1 rounded-xl" href="#">마이페이지</a>
+<a class="text-slate-600 dark:text-slate-400 hover:bg-[#f6f3ee] dark:hover:bg-slate-800 transition-colors duration-200 px-3 py-1 rounded-xl" href="#">검색</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="p-2 rounded-full hover:bg-[#f6f3ee] transition-colors"><span class="material-symbols-outlined text-[#002D5E]">language</span></button>
+<button class="p-2 rounded-full hover:bg-[#f6f3ee] transition-colors"><span class="material-symbols-outlined text-[#002D5E]">account_circle</span></button>
+</div>
+</header>
+<!-- SideNavBar Implementation -->
+<aside class="hidden md:flex flex-col h-full py-8 px-2 bg-[#f6f3ee] dark:bg-slate-900 w-64 fixed left-0 top-[72px]">
+<div class="px-6 mb-8">
+<h2 class="text-lg font-headline font-bold text-[#001939] dark:text-white">타임라인</h2>
+<p class="text-xs font-label uppercase tracking-widest text-slate-500">연대순</p>
+</div>
+<div class="space-y-1">
+<a class="flex items-center space-x-3 px-6 py-3 border-l-4 border-[#002D5E] dark:border-blue-400 text-[#002D5E] dark:text-blue-400 bg-white dark:bg-slate-800 font-bold transition-all" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="text-sm font-medium font-label">창조 시대</span>
+</a>
+<a class="flex items-center space-x-3 px-6 py-3 text-slate-500 dark:text-slate-400 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-sm font-medium font-label">족장 시대</span>
+</a>
+<a class="flex items-center space-x-3 px-6 py-3 text-slate-500 dark:text-slate-400 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all" href="#">
+<span class="material-symbols-outlined">directions_walk</span>
+<span class="text-sm font-medium font-label">출애굽 시대</span>
+</a>
+<a class="flex items-center space-x-3 px-6 py-3 text-slate-500 dark:text-slate-400 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all" href="#">
+<span class="material-symbols-outlined">gavel</span>
+<span class="text-sm font-medium font-label">사사 시대</span>
+</a>
+<a class="flex items-center space-x-3 px-6 py-3 text-slate-500 dark:text-slate-400 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all" href="#">
+<span class="material-symbols-outlined">fort</span>
+<span class="text-sm font-medium font-label">왕국 시대</span>
+</a>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="md:ml-64 pt-24 pb-32 px-6 lg:px-12 max-w-7xl mx-auto">
+<!-- Hero / Streak & Quick Link Section -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+<!-- Welcome & Streak -->
+<div class="lg:col-span-2 bg-gradient-to-br from-primary to-primary-container text-on-primary p-8 rounded-xl flex flex-col justify-between min-h-[240px]">
+<div>
+<h1 class="font-headline text-4xl mb-2">환영합니다, 학자님.</h1>
+<p class="font-body opacity-80 max-w-md">"주의 말씀은 내 발에 등이요 내 길에 빛이니이다." — 시편 119:105</p>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex items-center space-x-4">
+<div class="bg-secondary-container/20 p-4 rounded-full">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<div>
+<p class="text-xs font-label uppercase tracking-widest opacity-70">연속 읽기</p>
+<p class="text-3xl font-bold">12일째</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-xs font-label uppercase tracking-widest opacity-70">일일 목표</p>
+<p class="text-xl font-medium">15 / 20 분</p>
+</div>
+</div>
+</div>
+<!-- Quick Link Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm flex flex-col border border-outline-variant/15">
+<div class="flex items-center space-x-2 mb-6">
+<span class="material-symbols-outlined text-secondary">bookmark</span>
+<span class="text-xs font-label uppercase tracking-widest text-secondary font-bold">마지막으로 읽은 곳</span>
+</div>
+<h3 class="font-headline text-2xl text-primary mb-1">히브리서 11장</h3>
+<p class="font-body text-on-surface-variant mb-8 italic">"믿음은 바라는 것들의 실상이요..."</p>
+<button class="mt-auto w-full py-3 bg-primary text-on-primary rounded-full font-label font-bold flex items-center justify-center space-x-2 hover:opacity-90 transition-opacity">
+<span>계속 읽기</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Progress Tracking: Bento Grid Style -->
+<section class="mb-12">
+<div class="flex items-end justify-between mb-8 px-2">
+<div>
+<h2 class="font-headline text-3xl text-primary">읽기 진도</h2>
+<p class="text-on-surface-variant">말씀을 향한 여정.</p>
+</div>
+<button class="text-primary font-bold text-sm flex items-center space-x-1 hover:underline">
+<span>전체 보기</span>
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Genesis Progress -->
+<div class="bg-surface-container-low p-6 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<span class="text-sm font-label font-bold text-primary">창세기</span>
+<span class="text-xs font-label text-on-surface-variant">25 / 50 장</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden mb-2">
+<div class="h-full bg-primary" style="width: 50%"></div>
+</div>
+<p class="text-right text-xs font-bold text-primary">50%</p>
+</div>
+<!-- Exodus Progress -->
+<div class="bg-surface-container-low p-6 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<span class="text-sm font-label font-bold text-primary">출애굽기</span>
+<span class="text-xs font-label text-on-surface-variant">8 / 40 장</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden mb-2">
+<div class="h-full bg-primary" style="width: 20%"></div>
+</div>
+<p class="text-right text-xs font-bold text-primary">20%</p>
+</div>
+<!-- Psalms Progress -->
+<div class="bg-surface-container-low p-6 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<span class="text-sm font-label font-bold text-primary">시편</span>
+<span class="text-xs font-label text-on-surface-variant">112 / 150 장</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden mb-2">
+<div class="h-full bg-primary" style="width: 75%"></div>
+</div>
+<p class="text-right text-xs font-bold text-primary">75%</p>
+</div>
+<!-- John Progress -->
+<div class="bg-surface-container-low p-6 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<span class="text-sm font-label font-bold text-primary">요한복음</span>
+<span class="text-xs font-label text-on-surface-variant">21 / 21 장</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden mb-2">
+<div class="h-full bg-secondary" style="width: 100%"></div>
+</div>
+<p class="text-right text-xs font-bold text-secondary">완독</p>
+</div>
+</div>
+</section>
+<!-- Recent Notes & Meditations -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<div class="lg:col-span-2">
+<h2 class="font-headline text-3xl text-primary mb-8 px-2">최근 묵상 노트</h2>
+<div class="space-y-6">
+<article class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/15 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-center mb-4">
+<span class="text-xs font-label uppercase tracking-widest text-secondary font-bold">로마서 8:28</span>
+<span class="text-xs text-on-surface-variant">2023년 10월 24일</span>
+</div>
+<h4 class="font-headline text-xl text-primary mb-3">주권적인 은혜에 대하여</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">모든 것이 합력하여 선을 이룬다는 깊은 깨달음은 단순한 위로의 약속이 아니라, 그리스도 안에서의 궁극적인 목적에 대한 약속입니다...</p>
+<div class="mt-6 flex space-x-3">
+<span class="px-3 py-1 bg-surface-container text-xs font-label rounded-full">섭리</span>
+<span class="px-3 py-1 bg-surface-container text-xs font-label rounded-full">확신</span>
+</div>
+</article>
+<article class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/15 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-center mb-4">
+<span class="text-xs font-label uppercase tracking-widest text-secondary font-bold">시편 23편</span>
+<span class="text-xs text-on-surface-variant">2023년 10월 22일</span>
+</div>
+<h4 class="font-headline text-xl text-primary mb-3">목자의 돌보심</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">사망의 음침한 골짜기에서도 주의 지팡이와 막대기가 안위하십니다. 그가 우리를 쉴 만한 물가로 인도하심은 단순한 휴식을 넘어 영혼의 소생을 위함입니다...</p>
+</article>
+</div>
+</div>
+<!-- Secondary Stats / Inspiration -->
+<div class="space-y-8">
+<div class="bg-surface-container-low rounded-xl overflow-hidden">
+<img class="w-full h-48 object-cover" data-alt="close-up of an open old bible on a rustic wooden table with soft warm sunlight streaming through a window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhuSZ0GbRlPGUYUiteO8hKWFOdA3a3exW8k0ROVB0MN8jbKFMLr8Ybfuo6aMftsdybr0ZJBtfeAzEk5BU2H66m-aGXdZvrTd86NyEgg2u3ftd25aOYqQUZNpCMm1kufxg61YGXQa0ha7z1RreGUeaH33zdPY14pmsVYSsXi3VgBtO39eIEYxF9ks6QDk5vjcV-48ra-Han03Yh8TWhpWdDaXrrGfUPjKHWErpuAF49iAIZxyEGKv4YT-nohqVhC5rVSte61GsBZIm9"/>
+<div class="p-6">
+<h3 class="font-headline text-xl mb-2">주간 통계</h3>
+<p class="text-sm text-on-surface-variant mb-4">이번 주 신약 성경을 4.5시간 동안 읽으셨습니다. 주로 "믿음"과 "봉사"에 집중하셨네요.</p>
+<button class="text-primary text-sm font-bold flex items-center space-x-1">
+<span>분석 보기</span>
+<span class="material-symbols-outlined text-sm">trending_up</span>
+</button>
+</div>
+</div>
+<div class="p-8 rounded-xl border-2 border-dashed border-outline-variant flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-4xl text-outline-variant mb-4">add_circle</span>
+<p class="font-label font-bold text-primary">새 읽기 계획 시작</p>
+<p class="text-xs text-on-surface-variant mt-1">대림절 또는 사순절 계획을 확인해보세요</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Persistent Bottom Note Sheet (Glassmorphism) -->
+<div class="fixed bottom-0 left-0 w-full z-[60] flex flex-col items-center">
+<div class="glass-note w-full max-w-4xl rounded-t-3xl shadow-[0_-4px_32px_rgba(28,28,25,0.06)] px-8 pt-3 pb-6 border-x border-t border-outline-variant/15">
+<div class="w-12 h-1.5 bg-surface-container-highest rounded-full mb-6 mx-auto"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<span class="material-symbols-outlined text-primary">edit_note</span>
+<p class="font-label text-sm font-bold text-primary">빠른 기록</p>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label text-sm font-bold">노트 저장</button>
+</div>
+</div>
+</div>
+<!-- BottomNavBar for Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl rounded-t-3xl shadow-[0_-4px_32px_rgba(28,28,25,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] font-label uppercase tracking-wider">읽기</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">play_circle</span>
+<span class="text-[10px] font-label uppercase tracking-wider">오디오</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#002D5E] dark:text-blue-300 font-bold hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+<span class="text-[10px] font-label uppercase tracking-wider">나의 정보</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-label uppercase tracking-wider">검색</span>
+</a>
+</nav>
+</body></html>

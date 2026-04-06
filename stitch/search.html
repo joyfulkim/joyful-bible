@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Joyful Bible - 검색 결과</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&amp;family=Nanum+Barun+Gothic:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#bcaa81",
+                    "on-surface": "#1c1c19",
+                    "inverse-primary": "#a9c7ff",
+                    "primary-container": "#002d5e",
+                    "on-secondary-container": "#785a1a",
+                    "tertiary-fixed-dim": "#d8c59b",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e5e2dd",
+                    "on-tertiary-fixed-variant": "#524525",
+                    "surface-tint": "#3e5f92",
+                    "outline-variant": "#c3c6d0",
+                    "surface-container-high": "#ebe8e3",
+                    "outline": "#747780",
+                    "primary": "#001939",
+                    "primary-fixed": "#d6e3ff",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#fed488",
+                    "on-background": "#1c1c19",
+                    "inverse-surface": "#31302d",
+                    "surface-bright": "#fcf9f4",
+                    "on-primary-container": "#7696cd",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#ffdea5",
+                    "on-error-container": "#93000a",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f6f3ee",
+                    "surface": "#fcf9f4",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#241a01",
+                    "on-primary-fixed": "#001b3d",
+                    "on-primary-fixed-variant": "#244779",
+                    "surface-dim": "#dcdad5",
+                    "secondary": "#775a19",
+                    "secondary-fixed-dim": "#e9c176",
+                    "background": "#fcf9f4",
+                    "inverse-on-surface": "#f3f0eb",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "tertiary-fixed": "#f5e1b5",
+                    "on-tertiary-container": "#4b3e1f",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "on-surface-variant": "#43474f",
+                    "on-secondary-fixed": "#261900",
+                    "surface-variant": "#e5e2dd",
+                    "surface-container": "#f0ede9",
+                    "tertiary": "#6b5d3a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": [
+                            "Noto Serif KR"
+                    ],
+                    "body": [
+                            "Nanum Barun Gothic"
+                    ],
+                    "label": [
+                            "Nanum Barun Gothic"
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Nanum Barun Gothic', sans-serif; }
+        .font-serif { font-family: 'Noto Serif KR', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { backdrop-filter: blur(24px); }
+        .gradient-primary { background: linear-gradient(135deg, #001939 0%, #002d5e 100%); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container/30 overflow-x-hidden">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 z-[60] w-full bg-[#fcf9f4] dark:bg-slate-950 flex justify-between items-center px-6 py-4 transition-colors duration-200">
+<div class="text-2xl font-bold font-serif text-[#001939] dark:text-white">Joyful Bible</div>
+<div class="hidden md:flex flex-1 max-w-2xl mx-8 relative items-center gap-3">
+<div class="flex-1 relative flex items-center bg-surface-container-high px-4 py-2.5 rounded-full shadow-none transition-colors duration-200">
+<span class="material-symbols-outlined text-slate-400 mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface-variant font-body" placeholder="은혜, 다윗, 또는 출애굽기 20장 검색..." type="text" value="은혜"/>
+<div class="flex items-center gap-2 border-l border-outline-variant/30 pl-3 ml-2">
+<span class="text-xs font-bold text-primary tracking-wider uppercase">한국어</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:bg-[#f6f3ee] dark:hover:bg-slate-800 p-2 rounded-full transition-colors duration-200">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">language</span>
+</button>
+<button class="hover:bg-[#f6f3ee] dark:hover:bg-slate-800 p-2 rounded-full transition-colors duration-200">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">account_circle</span>
+</button>
+</div>
+</header>
+<div class="flex min-h-screen pt-20">
+<!-- SideNavBar / Timeline Filter Shell -->
+<aside class="hidden lg:flex flex-col h-[calc(100vh-80px)] w-64 fixed left-0 bg-[#f6f3ee] dark:bg-slate-900 py-8 px-4 ease-in-out duration-300">
+<div class="mb-8">
+<h3 class="text-lg font-serif font-bold text-[#001939] dark:text-white mb-1">상세 검색</h3>
+<p class="text-xs font-body text-slate-500 uppercase tracking-widest">필터링</p>
+</div>
+<nav class="space-y-1">
+<div class="text-xs font-bold text-primary/50 px-2 py-2 uppercase tracking-tighter">카테고리별</div>
+<button class="w-full flex items-center gap-3 px-3 py-2.5 text-sm font-medium border-l-4 border-[#002D5E] dark:border-blue-400 text-[#002D5E] dark:text-blue-400 bg-white dark:bg-slate-800 font-bold transition-all">
+<span class="material-symbols-outlined text-lg">history_edu</span>
+                    전체
+                </button>
+<button class="w-full flex items-center gap-3 px-3 py-2.5 text-sm font-medium text-slate-500 hover:text-[#002D5E] hover:bg-white/50 transition-all">
+<span class="material-symbols-outlined text-lg">groups</span>
+                    인물
+                </button>
+<button class="w-full flex items-center gap-3 px-3 py-2.5 text-sm font-medium text-slate-500 hover:text-[#002D5E] hover:bg-white/50 transition-all">
+<span class="material-symbols-outlined text-lg">directions_walk</span>
+                    지명
+                </button>
+<button class="w-full flex items-center gap-3 px-3 py-2.5 text-sm font-medium text-slate-500 hover:text-[#002D5E] hover:bg-white/50 transition-all">
+<span class="material-symbols-outlined text-lg">gavel</span>
+                    주제
+                </button>
+<div class="mt-8 text-xs font-bold text-primary/50 px-2 py-2 uppercase tracking-tighter">시대별</div>
+<div class="flex flex-wrap gap-2 px-2 pt-2">
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-primary uppercase">창조 시대</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-primary uppercase">족장 시대</span>
+<span class="px-2 py-1 bg-surface-container-highest rounded text-[10px] font-bold text-primary uppercase">왕국 시대</span>
+</div>
+</nav>
+</aside>
+<!-- Main Results Canvas -->
+<main class="flex-1 lg:ml-64 px-6 md:px-12 py-8 max-w-5xl">
+<!-- Search Context & Stats -->
+<div class="mb-12">
+<span class="text-secondary font-bold text-sm tracking-widest uppercase mb-2 block">검색 결과</span>
+<h1 class="text-4xl md:text-5xl font-serif font-bold text-primary mb-4 tracking-tight">"은혜"</h1>
+<p class="text-on-surface-variant font-body max-w-2xl leading-relaxed">
+                    66개 성경 권에서 총 1,248개의 일치 항목을 찾았습니다. 바울 서신과 시편에서 가장 많이 언급되었습니다.
+                </p>
+</div>
+<!-- Bento Featured Results -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-xl relative overflow-hidden group shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
+<div class="relative z-10">
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary mb-3 block">주요 주제</span>
+<h2 class="text-3xl font-serif font-bold text-primary mb-4 leading-tight">은혜의 교리</h2>
+<p class="text-on-surface-variant font-body mb-6 text-lg leading-relaxed">하나님의 거저 주시는 선물이며, 에베소서 2:8-9에 가장 명시적으로 설명되어 있습니다.</p>
+<button class="gradient-primary text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-md hover:opacity-90 transition-opacity">주제 공부하기</button>
+</div>
+<div class="absolute right-0 bottom-0 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[160px]" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col justify-between">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant mb-2 block">관련 인물</span>
+<h3 class="text-2xl font-serif font-bold text-primary mb-2">사도 바울</h3>
+<p class="text-sm font-body text-on-surface-variant">서신서에서 "은혜"(카리스)라는 단어를 100회 이상 언급했습니다.</p>
+</div>
+<div class="flex -space-x-2 mt-4">
+<img class="w-8 h-8 rounded-full border-2 border-surface object-cover" data-alt="부드러운 조명 아래 따뜻한 표정을 지은 학구적인 노인의 초상화" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvl_ZjOG0piZBAUle68BALQ5-pWcufz9sdMYtP4VmzxvbuPTYfaFRYGtL4inZdc3qdFowMoFsZE6l5uo-9246ethNpoCy7eGT2BeOBhbuBZT1OT7sm880cmqz-76OBwOUc_tdZMs8fuCsFJo9qC_FoU_OMj7AR_9yL0Xhcz3fLyaeZUoE7j3yDd3bH0ecOfhW5IVu26VX-euh-BJLYPN4eqNpIYj3k7PsYPibZQuYND0wbsZVq0Oonre8z1F-eA4J37f8hPug6cv1i"/>
+<img class="w-8 h-8 rounded-full border-2 border-surface object-cover" data-alt="역사적인 도서관 배경에서 집중하고 있는 남성의 초상화" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFpfO-SY-Mcd7i21WFmJpcplauBNuLE2FgFFaQyjmsp0_KUoeZ1REWN5MUtGcYCdgHJBGkLHr_dxrsV64khsPlarYDDhvg7plTLTqW7644StWEdIsn75pwE3aXX5stFGDbDnT0ttGvuVYgQi6RwOPODxhA6BrptWP8qwtdYsvBvEVeGZ2PKR8F9dMe12dC2C61Kl3C8HiHzeMl4iqTl_tBe5XUCKu43LvhYwidn7izp8sRZgNaZq1By3ZR5FivQmTz-61s14WnbmLG"/>
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container text-[10px] flex items-center justify-center font-bold">+12</div>
+</div>
+</div>
+</div>
+<!-- Results List -->
+<div class="space-y-8">
+<!-- Verse Result 1 -->
+<div class="group bg-surface-container-lowest hover:bg-white p-6 md:p-8 rounded-xl transition-all">
+<div class="flex items-start justify-between mb-4">
+<div>
+<span class="text-xs font-bold text-secondary uppercase tracking-widest mb-1 block">에베소서 2:8</span>
+<h3 class="text-xl font-serif font-bold text-primary">"너희는 그 <mark class="bg-secondary-fixed/50 px-1 rounded-sm">은혜</mark>에 의하여 믿음으로 말미암아 구원을 받았으니..."</h3>
+</div>
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+<!-- Context Snippet -->
+<div class="bg-surface-container-low/50 p-4 rounded-lg border-l-2 border-secondary/20">
+<p class="text-sm font-body text-on-surface-variant italic leading-relaxed">
+<span class="opacity-50">...이것은 너희에게서 난 것이 아니요 하나님의 선물이라</span> [8] 너희는 그 은혜에 의하여 믿음으로 말미암아 구원을 받았으니... <span class="opacity-50">행위에서 난 것이 아니니 이는 누구든지 자랑하지 못하게 함이라</span>
+</p>
+</div>
+<div class="mt-4 flex items-center gap-4 text-xs font-bold text-primary/40 uppercase tracking-tighter">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">share</span> 공유</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">edit_note</span> 노트 추가</span>
+</div>
+</div>
+<!-- Verse Result 2 -->
+<div class="group bg-surface-container-lowest hover:bg-white p-6 md:p-8 rounded-xl transition-all">
+<div class="flex items-start justify-between mb-4">
+<div>
+<span class="text-xs font-bold text-secondary uppercase tracking-widest mb-1 block">요한복음 1:14</span>
+<h3 class="text-xl font-serif font-bold text-primary">"말씀이 육신이 되어... <mark class="bg-secondary-fixed/50 px-1 rounded-sm">은혜</mark>와 진리가 충만하더라."</h3>
+</div>
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+<div class="bg-surface-container-low/50 p-4 rounded-lg border-l-2 border-secondary/20">
+<p class="text-sm font-body text-on-surface-variant italic leading-relaxed">
+<span class="opacity-50">말씀이 육신이 되어 우리 가운데 거하시매 우리가 그의 영광을 보니...</span> 은혜와 진리가 충만하더라.
+                        </p>
+</div>
+<div class="mt-4 flex items-center gap-4 text-xs font-bold text-primary/40 uppercase tracking-tighter">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">share</span> 공유</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">edit_note</span> 노트 추가</span>
+</div>
+</div>
+<!-- Verse Result 3 -->
+<div class="group bg-surface-container-lowest hover:bg-white p-6 md:p-8 rounded-xl transition-all">
+<div class="flex items-start justify-between mb-4">
+<div>
+<span class="text-xs font-bold text-secondary uppercase tracking-widest mb-1 block">로마서 3:24</span>
+<h3 class="text-xl font-serif font-bold text-primary">"...하나님의 <mark class="bg-secondary-fixed/50 px-1 rounded-sm">은혜</mark>로 값 없이 의롭다 하심을 얻은 자 되었느니라."</h3>
+</div>
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+<div class="bg-surface-container-low/50 p-4 rounded-lg border-l-2 border-secondary/20">
+<p class="text-sm font-body text-on-surface-variant italic leading-relaxed">
+<span class="opacity-50">...모든 사람이 죄를 범하였으매 하나님의 영광에 이르지 못하더니</span> [24] 하나님의 은혜로 값 없이 의롭다 하심을 얻은 자 되었느니라.
+                        </p>
+</div>
+<div class="mt-4 flex items-center gap-4 text-xs font-bold text-primary/40 uppercase tracking-tighter">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">share</span> 공유</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">edit_note</span> 노트 추가</span>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-16 flex flex-col items-center gap-4">
+<button class="bg-surface-container-highest text-primary px-10 py-4 rounded-full font-bold text-sm hover:bg-outline-variant transition-colors">
+                    결과 더 보기
+                </button>
+<p class="text-xs text-on-surface-variant/50 font-body">1,248개의 결과 중 1-15개 표시 중</p>
+</div>
+</main>
+</div>
+<!-- BottomNavBar Shell -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl flex justify-around items-center px-4 pb-6 pt-3 shadow-[0_-4px_32px_rgba(28,28,25,0.06)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] uppercase tracking-wider font-body mt-1">읽기</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">play_circle</span>
+<span class="text-[10px] uppercase tracking-wider font-body mt-1">오디오</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="text-[10px] uppercase tracking-wider font-body mt-1">노트</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#002D5E] dark:text-blue-300 font-bold scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="text-[10px] uppercase tracking-wider font-body mt-1">검색</span>
+</a>
+</nav>
+<!-- FAB Contextual -->
+<button class="fixed right-6 bottom-24 md:bottom-12 p-5 gradient-primary text-white rounded-full shadow-[0_8px_32px_rgba(0,25,57,0.3)] hover:scale-105 transition-transform z-40">
+<span class="material-symbols-outlined text-2xl">mic</span>
+</button>
+</body></html>
