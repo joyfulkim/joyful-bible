@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Joyful Bible - 인물/장소 상세 정보</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&amp;family=Nanum+Gothic:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#bcaa81",
+                        "on-surface": "#1c1c19",
+                        "inverse-primary": "#a9c7ff",
+                        "primary-container": "#002d5e",
+                        "on-secondary-container": "#785a1a",
+                        "tertiary-fixed-dim": "#d8c59b",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e5e2dd",
+                        "on-tertiary-fixed-variant": "#524525",
+                        "surface-tint": "#3e5f92",
+                        "outline-variant": "#c3c6d0",
+                        "surface-container-high": "#ebe8e3",
+                        "outline": "#747780",
+                        "primary": "#001939",
+                        "primary-fixed": "#d6e3ff",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#fed488",
+                        "on-background": "#1c1c19",
+                        "inverse-surface": "#31302d",
+                        "surface-bright": "#fcf9f4",
+                        "on-primary-container": "#7696cd",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdea5",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f6f3ee",
+                        "surface": "#fcf9f4",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#241a01",
+                        "on-primary-fixed": "#001b3d",
+                        "on-primary-fixed-variant": "#244779",
+                        "surface-dim": "#dcdad5",
+                        "secondary": "#775a19",
+                        "secondary-fixed-dim": "#e9c176",
+                        "background": "#fcf9f4",
+                        "inverse-on-surface": "#f3f0eb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "tertiary-fixed": "#f5e1b5",
+                        "on-tertiary-container": "#4b3e1f",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-surface-variant": "#43474f",
+                        "on-secondary-fixed": "#261900",
+                        "surface-variant": "#e5e2dd",
+                        "surface-container": "#f0ede9",
+                        "tertiary": "#6b5d3a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif KR", "serif"],
+                        "body": ["Nanum Gothic", "sans-serif"],
+                        "label": ["Nanum Gothic", "sans-serif"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scripture-highlight {
+            border-bottom: 2px dashed #bcaa81;
+            cursor: pointer;
+        }
+        .glass-sheet {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="bg-[#fcf9f4] dark:bg-slate-950 flex justify-between items-center w-full px-6 py-4 fixed top-0 z-40">
+<div class="text-2xl font-bold font-headline text-[#001939] dark:text-white">Joyful Bible</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-8 items-center">
+<span class="text-[#002D5E] dark:text-blue-400 font-bold cursor-pointer transition-colors duration-200">성경 읽기</span>
+<span class="text-slate-600 dark:text-slate-400 hover:bg-[#f6f3ee] dark:hover:bg-slate-800 cursor-pointer px-3 py-1 rounded transition-colors duration-200">타임라인</span>
+<span class="text-slate-600 dark:text-slate-400 hover:bg-[#f6f3ee] dark:hover:bg-slate-800 cursor-pointer px-3 py-1 rounded transition-colors duration-200">서재</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400 cursor-pointer">language</span>
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400 cursor-pointer">account_circle</span>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="pt-24 pb-32 px-6 max-w-3xl mx-auto">
+<header class="mb-12">
+<h1 class="font-headline text-4xl md:text-5xl text-primary mb-4">창세기 12장</h1>
+<p class="font-body text-sm text-on-surface-variant tracking-widest uppercase">아브람을 부르시다</p>
+</header>
+<section class="space-y-8 font-headline text-xl leading-relaxed text-on-surface">
+<p>
+<span class="text-on-surface-variant text-sm mr-2 select-none">1</span>
+                여호와께서 <span class="scripture-highlight">아브람</span>에게 이르시되 너는 너의 고향과 친척과 아버지의 집을 떠나 내가 네게 보여 줄 땅으로 가라
+            </p>
+<p>
+<span class="text-on-surface-variant text-sm mr-2 select-none">2</span>
+                내가 너로 큰 민족을 이루고 네게 복을 주어 네 이름을 창대하게 하리니 너는 복이 될지라
+            </p>
+<p>
+<span class="text-on-surface-variant text-sm mr-2 select-none">3</span>
+                너를 축복하는 자에게는 내가 복을 내리고 너를 저주하는 자에게는 내가 저주하리니 땅의 모든 족속이 너로 말미암아 복을 얻을 것이라 하신지라
+            </p>
+<p>
+<span class="text-on-surface-variant text-sm mr-2 select-none">4</span>
+                이에 <span class="scripture-highlight">아브람</span>이 여호와의 말씀을 따라갔고 롯도 그와 함께 갔으며 <span class="scripture-highlight">아브람</span>이 <span class="scripture-highlight">하란</span>을 떠날 때에 칠십오 세였더라
+            </p>
+</section>
+</main>
+<!-- Modal Overlay -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary/20 backdrop-blur-sm">
+<!-- Person/Place Detail Popup -->
+<div class="bg-surface-container-lowest w-full max-w-xl rounded-full overflow-hidden shadow-[0_32px_64px_-12px_rgba(0,25,57,0.14)] flex flex-col md:flex-row relative">
+<!-- Close Button -->
+<button class="absolute top-4 right-4 z-10 w-10 h-10 flex items-center justify-center rounded-full bg-white/80 backdrop-blur-md text-primary hover:bg-white transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<!-- Image Section -->
+<div class="w-full md:w-5/12 h-64 md:h-auto overflow-hidden">
+<img alt="별이 빛나는 밤 사막 계곡에 서 있는 고대 족장의 모습" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1TIYLzDj16kp2Xy2J9tCand4nZEGIKuwjrczEwdBRLHGZ-m2nxoBbf9MNBRdytScOagDWuoXPbOXaKhA3XGf_fBnZS7rA75fuCQXiGayirNpJxbFsZmacCOo7LqL0vgzov0oPx-_iOihiekXJkNa8lbjoB8ovk58jOZkL00GK5sqNw4sv2jzuingCjj5RRjBoOiF8OqZvHjNlicygY_pw8RTjgfri-b5eDhEI4oXIjkYei8ke6quGSXsnyWN4Hz1j4OQLpEKVEB8q"/>
+</div>
+<!-- Content Section -->
+<div class="w-full md:w-7/12 p-8 md:p-10 flex flex-col justify-center">
+<div class="mb-6">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-secondary font-bold mb-2 block">성경 인물</span>
+<h2 class="font-headline text-3xl text-primary font-bold">아브라함</h2>
+<p class="font-label text-xs text-on-surface-variant mt-1 italic">구 아브람</p>
+</div>
+<div class="space-y-4 mb-8">
+<p class="font-body text-on-surface leading-relaxed text-sm">
+                        "열국의 아버지"로 알려진 아브라함은 히브리 민족의 첫 번째 족장이자 유대교, 기독교, 이슬람교의 핵심 인물입니다. 하나님께서는 그를 부르시어 고향인 우르를 떠나 가나안 땅으로 가라고 명하셨습니다.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-[10px] font-bold text-primary-container">창세기 12-25</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-[10px] font-bold text-primary-container">언약</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-[10px] font-bold text-primary-container">믿음</span>
+</div>
+</div>
+<!-- Related Verses -->
+<div>
+<h3 class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-4">관련 성경 구절</h3>
+<div class="space-y-2">
+<a class="group flex items-center justify-between p-3 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors" href="#">
+<div>
+<p class="text-xs font-bold text-primary">창세기 15:5</p>
+<p class="text-[10px] text-on-surface-variant truncate w-48">"그를 이끌고 밖으로 나가 이르시되 하늘을 우러러 뭇별을 셀 수 있나 보라..."</p>
+</div>
+<span class="material-symbols-outlined text-sm text-secondary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="group flex items-center justify-between p-3 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors" href="#">
+<div>
+<p class="text-xs font-bold text-primary">히브리서 11:8</p>
+<p class="text-[10px] text-on-surface-variant truncate w-48">"믿음으로 아브라함은 부르심을 받았을 때에 순종하여..."</p>
+</div>
+<span class="material-symbols-outlined text-sm text-secondary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="mt-8">
+<button class="w-full py-3 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-full font-label text-sm font-bold shadow-lg shadow-primary/10 hover:opacity-90 transition-opacity">
+                        상세 전기 보기
+                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- BottomNavBar (Mobile Shell) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl rounded-t-3xl shadow-[0_-4px_32px_rgba(28,28,25,0.06)] md:hidden">
+<div class="flex flex-col items-center justify-center text-[#002D5E] dark:text-blue-300 font-bold hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-label text-[10px] uppercase tracking-wider mt-1">읽기</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="play_circle">play_circle</span>
+<span class="font-label text-[10px] uppercase tracking-wider mt-1">오디오</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+<span class="font-label text-[10px] uppercase tracking-wider mt-1">노트</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label text-[10px] uppercase tracking-wider mt-1">검색</span>
+</div>
+</nav>
+<!-- SideNavBar -->
+<aside class="hidden lg:flex flex-col h-screen w-64 fixed left-0 top-0 py-8 px-2 bg-[#f6f3ee] dark:bg-slate-900 tonal-shift">
+<div class="px-6 mb-10">
+<h2 class="text-lg font-headline font-bold text-[#001939] dark:text-white">타임라인</h2>
+<p class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest">연대표</p>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-4 px-6 py-4 border-l-4 border-[#002D5E] dark:border-blue-400 text-[#002D5E] dark:text-blue-400 bg-white dark:bg-slate-800 font-bold ease-in-out duration-300">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="font-label text-sm">창조</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-slate-500 dark:text-slate-400 hover:bg-white/50 dark:hover:bg-slate-800/50 hover:text-[#002D5E] ease-in-out duration-300 cursor-pointer">
+<span class="material-symbols-outlined">groups</span>
+<span class="font-label text-sm">족장 시대</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-slate-500 dark:text-slate-400 hover:bg-white/50 dark:hover:bg-slate-800/50 hover:text-[#002D5E] ease-in-out duration-300 cursor-pointer">
+<span class="material-symbols-outlined">directions_walk</span>
+<span class="font-label text-sm">출애굽</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-slate-500 dark:text-slate-400 hover:bg-white/50 dark:hover:bg-slate-800/50 hover:text-[#002D5E] ease-in-out duration-300 cursor-pointer">
+<span class="material-symbols-outlined">gavel</span>
+<span class="font-label text-sm">사사 시대</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-slate-500 dark:text-slate-400 hover:bg-white/50 dark:hover:bg-slate-800/50 hover:text-[#002D5E] ease-in-out duration-300 cursor-pointer">
+<span class="material-symbols-outlined">fort</span>
+<span class="font-label text-sm">왕국 시대</span>
+</div>
+</div>
+</aside>
+</body></html>
